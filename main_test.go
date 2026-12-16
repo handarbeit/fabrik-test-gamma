@@ -109,6 +109,7 @@ func TestGreetingOutput(t *testing.T) {
 				"e2e-cross-repo-spawn-20261126-165237-1503",
 				"e2e-cross-repo-spawn-20261126-215158-5332",
 				"e2e-cross-repo-spawn-20261216-061950-1087",
+				"e2e-cross-repo-spawn-20261216-082548-4718",
 			},
 		},
 		{
@@ -208,6 +209,7 @@ func TestGreetingOutput(t *testing.T) {
 				"e2e-cross-repo-spawn-20261126-165237-1503",
 				"e2e-cross-repo-spawn-20261126-215158-5332",
 				"e2e-cross-repo-spawn-20261216-061950-1087",
+				"e2e-cross-repo-spawn-20261216-082548-4718",
 			},
 		},
 	}
